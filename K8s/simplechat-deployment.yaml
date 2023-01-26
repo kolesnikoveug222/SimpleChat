@@ -46,8 +46,14 @@ spec:
                   key: DATABASE_URL
             - name: SPRING_DATA_MONGODB_HOST
               value: mongodb
-            - name: SPRING_KAFKA_BOOTSTRAP_SERVERS
-              value: PLAINTEXT://kafka-broker:9092
+#            - name: SPRING_KAFKA_BOOTSTRAP_SERVERS
+#              value: kafka-broker:9092
+#            - name: spring.kafka.bootstrap-servers
+#              value: kafka-broker:9092
+
+
+#              value: PLAINTEXT://kafka-broker:9092
+#            - name: SPRING_KAFKA
 #              valueFrom:
 #                configMapKeyRef:
 #                  name: configmap-mongodb
